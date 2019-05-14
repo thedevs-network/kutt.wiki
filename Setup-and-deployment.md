@@ -59,7 +59,7 @@ Start the database:
 sudo service neo4j start
 ```
 #### Assing indexes and constraints
-Now we need a way to run some CYPHER queries. You can run command in CLI but I like to run queries in the desktop app's browser. For some of these queries you might need to create some links and visit them to create records in the database.
+Now we need a way to run some CYPHER queries. You can run commands in CLI by using [cypher-shell](https://neo4j.com/docs/operations-manual/current/tools/cypher-shell/) but I like to run queries on the desktop app's browser. For some of these queries you might need to create some links and visit them to create records in the database.
 
 First gonna add index to link nodes, it reduce the time that it takes to get links:
 ```
