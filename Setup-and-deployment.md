@@ -112,7 +112,7 @@ module.exports = {
 };
 ```
 #### Config
-Pull the code from the repository. Now copy both `config.example.js` files to `config.js` in their folders respectively and fill  them based on the comments inside them. Install dependencies and build the app by running the next commands while you're in the root folder:
+Pull the code from the repository. Now copy `.example.env` file to `.env` and fill it based on the comments inside it. Install dependencies and build the app by running the next commands while you're in the root folder:
 ```
 npm install
 npm run build
