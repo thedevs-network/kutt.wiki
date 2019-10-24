@@ -1,17 +1,3 @@
-In this wiki I'm gonna write things that I did in order to deploy Kutt in production. Of course I can't cover everything, you can always do your extra actions to make the app even faster, secure and more stable.
-
-# Sections
-* [Server](#server)
-* [Neo4j](#neo4j)
-* [Redis](#redis)
-* [Kutt](#kutt)
-* [NGINX (reverse proxy)](#nginx)
-* [SSL](#ssl)
-
-## Server
-Kutt is running in two different VPS instances. Both of them are running in Debian. One of them is for hosting Neo4j database, which I started with 1 core CPU and 2GB of RAM, but since the app has got huge I upgraded it and it now has 2 CPU cores and 6GB of RAM. The other one is for Kutt app itself, with 1 CPU core and 1GB of RAM.
-
-## Neo4j
 I basically just followed [Neo4j's official documentation](https://neo4j.com/docs/operations-manual/current/installation/linux/debian/) on how to install it on Debian. Important things is to make sure you have Java 8 installed on your machine and if you have multiple versions of Java installed, then read [their docs](https://neo4j.com/docs/operations-manual/current/installation/linux/debian/#multiple-java-versions) on how to deal with it. This is the steps I went through:
 
 #### Install Java 8
